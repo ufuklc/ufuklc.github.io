@@ -1,27 +1,425 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Premium Raw Leather Trading</title>
     <meta name="description" content="Premium raw leather trading company specializing in quality leather materials" />
     <meta name="author" content="Leather Trading Co" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>LeatherCraft Trading</h1>
+                </div>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#vision">Vision</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher">
+                    <div class="dropdown">
+                        <button class="dropdown-btn" onclick="toggleDropdown()">
+                            <span class="flag">🇺🇸</span>
+                            <span class="lang-text">EN</span>
+                            <span class="chevron">▼</span>
+                        </button>
+                        <div class="dropdown-menu" id="languageMenu">
+                            <div class="dropdown-item" onclick="selectLanguage('en', '🇺🇸', 'EN')">
+                                <span class="flag">🇺🇸</span>
+                                <span>English</span>
+                            </div>
+                            <div class="dropdown-item" onclick="selectLanguage('tr', '🇹🇷', 'TR')">
+                                <span class="flag">🇹🇷</span>
+                                <span>Türkçe</span>
+                            </div>
+                            <div class="dropdown-item" onclick="selectLanguage('fr', '🇫🇷', 'FR')">
+                                <span class="flag">🇫🇷</span>
+                                <span>Français</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
-    <meta property="og:title" content="112b8d96-8f1c-44b6-8ac3-6840f84305d1" />
-    <meta property="og:description" content="Lovable Generated Project" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Premium Raw<br>
+                        Leather Trading
+                    </h1>
+                    <div class="hero-subtitle-container">
+                        <p class="hero-subtitle">
+                            Sourcing the finest quality raw leather materials from traditional craftsmen 
+                            and tanneries around the world.
+                        </p>
+                        <p class="hero-subtitle">
+                            Three generations of expertise in leather trade, 
+                            delivering excellence to manufacturers worldwide.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-divider">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" 
+                      fill="hsl(35, 15%, 96%)"/>
+            </svg>
+        </div>
+    </section>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-  </head>
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="two-column-grid">
+                <div class="content-column">
+                    <h2 class="section-title">About Our Heritage</h2>
+                    <div class="text-content">
+                        <p>
+                            Founded in 1952, our family business has been at the forefront of 
+                            raw leather trading for over seven decades. We've built lasting 
+                            relationships with artisan tanneries and traditional craftsmen 
+                            across three continents.
+                        </p>
+                        <p>
+                            Our expertise lies in sourcing, grading, and distributing premium 
+                            raw leather materials to manufacturers who demand nothing but the finest. 
+                            From automotive to luxury goods, our leather forms the foundation 
+                            of exceptional products worldwide.
+                        </p>
+                        <p>
+                            Every hide tells a story of quality, tradition, and meticulous 
+                            craftsmanship – values we've carried forward through three generations 
+                            of dedicated service to the global leather industry.
+                        </p>
+                    </div>
+                </div>
+                <div class="image-column">
+                    <div class="image-container">
+                        <img src="src/assets/about-leather.jpg" alt="Premium leather materials in our workshop" class="section-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    <!-- Vision Section -->
+    <section id="vision" class="vision-section">
+        <div class="container">
+            <div class="two-column-grid reverse">
+                <div class="image-column">
+                    <div class="image-container">
+                        <img src="src/assets/vision-craft.jpg" alt="Master craftsman working with premium leather" class="section-image">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+                <div class="content-column">
+                    <h2 class="section-title">Our Vision & Values</h2>
+                    <div class="text-content">
+                        <p>
+                            We envision a world where traditional leather craftsmanship thrives 
+                            alongside modern manufacturing excellence. Our mission is to bridge 
+                            the gap between time-honored techniques and contemporary quality standards.
+                        </p>
+                        <p>
+                            <strong>Quality First:</strong> Every piece of leather 
+                            we source undergoes rigorous inspection to ensure it meets our 
+                            uncompromising standards for texture, durability, and appearance.
+                        </p>
+                        <p>
+                            <strong>Sustainable Practices:</strong> We partner 
+                            only with tanneries that employ responsible sourcing and 
+                            environmentally conscious processing methods.
+                        </p>
+                        <p>
+                            <strong>Global Reach:</strong> From small artisan 
+                            workshops to large-scale manufacturers, we serve clients worldwide 
+                            with the same dedication to excellence that has defined our legacy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Premium Products</h2>
+                <p class="section-subtitle">
+                    Discover our carefully curated selection of raw leather materials, 
+                    each chosen for its exceptional quality and unique characteristics.
+                </p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="src/assets/product-cowhide.jpg" alt="Premium Cowhide" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Premium Cowhide</h3>
+                        <p class="product-description">
+                            High-grade cowhide leather ideal for furniture, automotive, and heavy-duty applications. Known for durability and rich natural grain.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="src/assets/product-sheepskin.jpg" alt="Soft Sheepskin" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Soft Sheepskin</h3>
+                        <p class="product-description">
+                            Luxuriously soft sheepskin perfect for garments, gloves, and interior applications. Excellent drape and comfort.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="src/assets/product-goatskin.jpg" alt="Fine Goatskin" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Fine Goatskin</h3>
+                        <p class="product-description">
+                            Premium goatskin with distinctive grain pattern. Ideal for luxury goods, bookbinding, and fine leather accessories.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="src/assets/product-calf.jpg" alt="Calf Leather" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Calf Leather</h3>
+                        <p class="product-description">
+                            Smooth, fine-grain calf leather prized for its elegance. Perfect for high-end shoes, handbags, and luxury accessories.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="src/assets/product-suede.jpg" alt="Suede Finish" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Suede Finish</h3>
+                        <p class="product-description">
+                            Velvety soft suede with distinctive napped surface. Excellent for fashion, footwear, and decorative applications.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="src/assets/product-nubuck.jpg" alt="Nubuck Quality" class="product-image">
+                        <div class="product-overlay"></div>
+                    </div>
+                    <div class="product-content">
+                        <h3 class="product-title">Nubuck Quality</h3>
+                        <p class="product-description">
+                            Premium nubuck with fine, soft texture. Ideal for casual footwear, furniture, and contemporary leather goods.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">
+                    Ready to discuss your leather material needs? Our experienced team 
+                    is here to help you find the perfect raw materials for your projects.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3 class="contact-title">Head Office</h3>
+                    <div class="contact-details">
+                        <p>123 Leather District Avenue</p>
+                        <p>Industrial Zone, Istanbul 34000</p>
+                        <p>Turkey</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3 class="contact-title">Phone Numbers</h3>
+                    <div class="contact-details">
+                        <p>+90 212 555 0123</p>
+                        <p>+90 212 555 0124</p>
+                        <p>Fax: +90 212 555 0125</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3 class="contact-title">Email Contact</h3>
+                    <div class="contact-details">
+                        <p>info@leathercrafttrading.com</p>
+                        <p>sales@leathercrafttrading.com</p>
+                        <p>export@leathercrafttrading.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🕒</div>
+                    <h3 class="contact-title">Business Hours</h3>
+                    <div class="contact-details">
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                        <p>Saturday: 9:00 AM - 4:00 PM</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="map-placeholder">
+                <div class="map-content">
+                    <div class="map-icon">📍</div>
+                    <div class="map-text">
+                        <h3>Visit Our Location</h3>
+                        <p>Interactive map integration would be placed here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="footer-title">LeatherCraft Trading</h3>
+                    <p class="footer-text">
+                        Three generations of excellence in raw leather trading. 
+                        Connecting traditional craftsmanship with modern manufacturing needs.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Company</h4>
+                    <div class="footer-links">
+                        <p>About Our Heritage</p>
+                        <p>Our Vision & Values</p>
+                        <p>Product Catalog</p>
+                        <p>Contact Us</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Contact Information</h4>
+                    <div class="footer-contact">
+                        <p>123 Leather District Avenue</p>
+                        <p>Istanbul, Turkey</p>
+                        <p>+90 212 555 0123</p>
+                        <p>info@leathercrafttrading.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2024 LeatherCraft Trading. All rights reserved. | Established 1952</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language Dropdown
+        function toggleDropdown() {
+            const menu = document.getElementById('languageMenu');
+            menu.classList.toggle('show');
+        }
+
+        function selectLanguage(code, flag, text) {
+            const btn = document.querySelector('.dropdown-btn');
+            btn.querySelector('.flag').textContent = flag;
+            btn.querySelector('.lang-text').textContent = text;
+            
+            const menu = document.getElementById('languageMenu');
+            menu.classList.remove('show');
+        }
+
+        // Mobile Menu
+        function toggleMobileMenu() {
+            const nav = document.querySelector('.main-nav');
+            const btn = document.querySelector('.mobile-menu-btn');
+            nav.classList.toggle('show');
+            btn.classList.toggle('active');
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                
+                if (target) {
+                    // Close mobile menu if open
+                    const nav = document.querySelector('.main-nav');
+                    const btn = document.querySelector('.mobile-menu-btn');
+                    if (nav.classList.contains('show')) {
+                        nav.classList.remove('show');
+                        btn.classList.remove('active');
+                    }
+
+                    // Smooth scroll to target
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Close dropdowns when clicking outside
+        window.onclick = function(event) {
+            if (!event.target.matches('.dropdown-btn') && !event.target.closest('.dropdown-btn')) {
+                const menu = document.getElementById('languageMenu');
+                if (menu.classList.contains('show')) {
+                    menu.classList.remove('show');
+                }
+            }
+        }
+    </script>
+</body>
 </html>
