@@ -18,6 +18,10 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				'heading': ['Playfair Display', 'serif'],
+				'body': ['Inter', 'sans-serif'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -61,6 +65,14 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				// Custom leather design tokens
+				leather: {
+					brown: 'hsl(var(--leather-brown))',
+					tan: 'hsl(var(--leather-tan))',
+					cream: 'hsl(var(--leather-cream))',
+					amber: 'hsl(var(--warm-amber))',
+					deep: 'hsl(var(--deep-brown))'
 				}
 			},
 			borderRadius: {
